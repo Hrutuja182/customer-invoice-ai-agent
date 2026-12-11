@@ -1,0 +1,95 @@
+{
+  "invoice_id": "INV-2026-023",
+  "template": "D",
+  "order_id": "O024",
+  "contract_id": "K008",
+  "fields": {
+    "customer_name": "Hethur Knappe KGaA",
+    "customer_address": "Wilmsring 68, 81251 Herzberg, DE",
+    "customer_vat_id": "DE475255341",
+    "invoice_number": "INV-2026-023",
+    "invoice_date": "2026-10-18",
+    "due_date": "2026-11-17",
+    "payment_terms_days": 30,
+    "order_id": "O024",
+    "net": 8335.0,
+    "tax": 1583.65,
+    "gross": 9918.65,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 20,
+        "unit_price": 38.5,
+        "net": 770.0
+      },
+      {
+        "position": 2,
+        "product_id": "P003",
+        "quantity": 20,
+        "unit_price": 104.5,
+        "net": 2090.0
+      },
+      {
+        "position": 3,
+        "product_id": "P025",
+        "quantity": 50,
+        "unit_price": 109.5,
+        "net": 5475.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Hethur Knappe KGaA",
+    "customer_address": "Wilmsring 68, 81251 Herzberg, DE",
+    "customer_vat_id": "DE475255341",
+    "invoice_number": "INV-2026-023",
+    "invoice_date": "2026-10-18",
+    "due_date": "2026-11-17",
+    "payment_terms_days": 30,
+    "order_id": "O024",
+    "net": 8104.0,
+    "tax": 1539.76,
+    "gross": 9643.76,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 20,
+        "unit_price": 26.95,
+        "tax_rate": 0.19,
+        "net": 539.0
+      },
+      {
+        "position": 2,
+        "product_id": "P003",
+        "quantity": 20,
+        "unit_price": 104.5,
+        "tax_rate": 0.19,
+        "net": 2090.0
+      },
+      {
+        "position": 3,
+        "product_id": "P025",
+        "quantity": 50,
+        "unit_price": 109.5,
+        "tax_rate": 0.19,
+        "net": 5475.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E3",
+      "line": 1,
+      "expected": 38.5,
+      "found": 26.95,
+      "lookup_chain": [
+        "product P028 -> list price 38.50"
+      ]
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

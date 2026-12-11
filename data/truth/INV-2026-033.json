@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-033",
+  "template": "B",
+  "order_id": "O045",
+  "contract_id": "K020",
+  "fields": {
+    "customer_name": "Comercializadora Gárate S.L.N.E",
+    "customer_address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "customer_vat_id": "ES278248963",
+    "invoice_number": "INV-2026-033",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "payment_terms_days": 30,
+    "order_id": "O045",
+    "net": 7795.2,
+    "tax": 0.0,
+    "gross": 7795.2,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P023",
+        "quantity": 10,
+        "unit_price": 70.78,
+        "net": 707.8
+      },
+      {
+        "position": 2,
+        "product_id": "P009",
+        "quantity": 40,
+        "unit_price": 66.03,
+        "net": 2641.2
+      },
+      {
+        "position": 3,
+        "product_id": "P025",
+        "quantity": 40,
+        "unit_price": 104.03,
+        "net": 4161.2
+      },
+      {
+        "position": 4,
+        "product_id": "P012",
+        "quantity": 50,
+        "unit_price": 5.7,
+        "net": 285.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Comercializadora Gárate S.L.N.E",
+    "customer_address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "customer_vat_id": "ES278248963",
+    "invoice_number": "INV-2026-033",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "payment_terms_days": 30,
+    "order_id": "O045",
+    "net": 7795.2,
+    "tax": 0.0,
+    "gross": 7795.2,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P023",
+        "quantity": 10,
+        "unit_price": 70.78,
+        "tax_rate": 0.0,
+        "net": 707.8
+      },
+      {
+        "position": 2,
+        "product_id": "P009",
+        "quantity": 40,
+        "unit_price": 66.03,
+        "tax_rate": 0.0,
+        "net": 2641.2
+      },
+      {
+        "position": 3,
+        "product_id": "P025",
+        "quantity": 40,
+        "unit_price": 104.03,
+        "tax_rate": 0.0,
+        "net": 4161.2
+      },
+      {
+        "position": 4,
+        "product_id": "P012",
+        "quantity": 50,
+        "unit_price": 5.7,
+        "tax_rate": 0.0,
+        "net": 285.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

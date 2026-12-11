@@ -1,0 +1,93 @@
+{
+  "invoice_id": "INV-2026-040",
+  "template": "A",
+  "order_id": "O008",
+  "contract_id": "K019",
+  "fields": {
+    "customer_name": "Faggiani-Volta e figli",
+    "customer_address": "Rotonda Babato, 285 Piano 2, 14055 Monteleone Di Spoleto, IT",
+    "customer_vat_id": "IT039117182",
+    "invoice_number": "INV-2026-040",
+    "invoice_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "payment_terms_days": 14,
+    "order_id": "O008",
+    "net": 3790.0,
+    "tax": 0.0,
+    "gross": 3790.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P007",
+        "quantity": 5,
+        "unit_price": 58.0,
+        "net": 290.0
+      },
+      {
+        "position": 2,
+        "product_id": "P027",
+        "quantity": 40,
+        "unit_price": 87.5,
+        "net": 3500.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Faggiani-Volta e figli",
+    "customer_address": "Rotonda Babato, 285 Piano 2, 14055 Monteleone Di Spoleto, IT",
+    "customer_vat_id": "IT039117182",
+    "invoice_number": "INV-2026-040",
+    "invoice_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "payment_terms_days": 14,
+    "order_id": "O008",
+    "net": 5540.0,
+    "tax": 1052.6,
+    "gross": 6592.6,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P007",
+        "quantity": 5,
+        "unit_price": 58.0,
+        "tax_rate": 0.19,
+        "net": 290.0
+      },
+      {
+        "position": 2,
+        "product_id": "P027",
+        "quantity": 60,
+        "unit_price": 87.5,
+        "tax_rate": 0.19,
+        "net": 5250.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 3790.0,
+      "found_gross": 5540.0,
+      "difference": 1750.0,
+      "lookup_chain": [
+        "order O008 -> order lines",
+        "customer C019 -> contract K019 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    },
+    {
+      "type": "E10",
+      "expected_treatment": "0% tax with reverse-charge note",
+      "found_treatment": "product tax rates, no note",
+      "lookup_chain": [
+        "customer C019 -> tax_status reverse_charge",
+        "required tax treatment"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

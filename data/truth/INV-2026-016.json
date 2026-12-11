@@ -1,0 +1,114 @@
+{
+  "invoice_id": "INV-2026-016",
+  "template": "A",
+  "order_id": "O031",
+  "contract_id": "K015",
+  "fields": {
+    "customer_name": "Holmberg AB",
+    "customer_address": "Industrivägen 60, 78956 Alingsås, SE",
+    "customer_vat_id": "SE480184514",
+    "invoice_number": "INV-2026-016",
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-12-12",
+    "payment_terms_days": 60,
+    "order_id": "O031",
+    "net": 16625.0,
+    "tax": 0.0,
+    "gross": 16625.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P002",
+        "quantity": 25,
+        "unit_price": 114.0,
+        "net": 2850.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 100,
+        "unit_price": 58.0,
+        "net": 5800.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 40,
+        "unit_price": 87.5,
+        "net": 3500.0
+      },
+      {
+        "position": 4,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 89.5,
+        "net": 4475.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Holmberg AB",
+    "customer_address": "Industrivägen 60, 78956 Alingsås, SE",
+    "customer_vat_id": "SE480184514",
+    "invoice_number": "INV-2026-016",
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-12-12",
+    "payment_terms_days": 60,
+    "order_id": "O031",
+    "net": 18375.0,
+    "tax": 0.0,
+    "gross": 18375.0,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P002",
+        "quantity": 25,
+        "unit_price": 114.0,
+        "tax_rate": 0.0,
+        "net": 2850.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 100,
+        "unit_price": 58.0,
+        "tax_rate": 0.0,
+        "net": 5800.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 60,
+        "unit_price": 87.5,
+        "tax_rate": 0.0,
+        "net": 5250.0
+      },
+      {
+        "position": 4,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 89.5,
+        "tax_rate": 0.0,
+        "net": 4475.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 3,
+      "expected_gross": 16625.0,
+      "found_gross": 18375.0,
+      "difference": 1750.0,
+      "lookup_chain": [
+        "order O031 -> order lines",
+        "customer C015 -> contract K015 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

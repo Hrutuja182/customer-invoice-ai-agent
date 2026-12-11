@@ -1,0 +1,111 @@
+{
+  "invoice_id": "INV-2026-029",
+  "template": "B",
+  "order_id": "O026",
+  "contract_id": "K011",
+  "fields": {
+    "customer_name": "Hande",
+    "customer_address": "Truppstr. 17/30, 24020 Geldern, DE",
+    "customer_vat_id": "DE395376724",
+    "invoice_number": "INV-2026-029",
+    "invoice_date": "2026-10-23",
+    "due_date": "2026-11-22",
+    "payment_terms_days": 30,
+    "order_id": "O026",
+    "net": 8865.0,
+    "tax": 1684.35,
+    "gross": 10549.35,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P010",
+        "quantity": 100,
+        "unit_price": 35.55,
+        "net": 3555.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 40,
+        "unit_price": 52.2,
+        "net": 2088.0
+      },
+      {
+        "position": 3,
+        "product_id": "P014",
+        "quantity": 40,
+        "unit_price": 80.55,
+        "net": 3222.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Hande",
+    "customer_address": "Truppstr. 17/30, 24020 Geldern, DE",
+    "customer_vat_id": "DE395376724",
+    "invoice_number": "INV-2026-029",
+    "invoice_date": "2026-10-23",
+    "due_date": "2026-11-22",
+    "payment_terms_days": 30,
+    "order_id": "O026",
+    "net": 10304.0,
+    "tax": 1957.76,
+    "gross": 12261.76,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P010",
+        "quantity": 100,
+        "unit_price": 39.5,
+        "tax_rate": 0.19,
+        "net": 3950.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 60,
+        "unit_price": 52.2,
+        "tax_rate": 0.19,
+        "net": 3132.0
+      },
+      {
+        "position": 3,
+        "product_id": "P014",
+        "quantity": 40,
+        "unit_price": 80.55,
+        "tax_rate": 0.19,
+        "net": 3222.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 10549.35,
+      "found_gross": 11791.71,
+      "difference": 1242.36,
+      "lookup_chain": [
+        "order O026 -> order lines",
+        "customer C011 -> contract K011 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    },
+    {
+      "type": "E9",
+      "line": 1,
+      "expected": 35.55,
+      "found": 39.5,
+      "lookup_chain": [
+        "customer C011 -> contract K011",
+        "discount percent or special price",
+        "product P010 list price 39.50",
+        "expected unit price 35.55"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

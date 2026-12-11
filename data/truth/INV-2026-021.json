@@ -1,0 +1,110 @@
+{
+  "invoice_id": "INV-2026-021",
+  "template": "B",
+  "order_id": "O015",
+  "contract_id": "K016",
+  "fields": {
+    "customer_name": "Leclerc Rousset et Fils",
+    "customer_address": "4, avenue Adrienne Hervé, 33560 Humbert-sur-Jacquet, FR",
+    "customer_vat_id": "FR627048281",
+    "invoice_number": "INV-2026-021",
+    "invoice_date": "2026-10-17",
+    "due_date": "2026-12-01",
+    "payment_terms_days": 45,
+    "order_id": "O015",
+    "net": 18737.5,
+    "tax": 0.0,
+    "gross": 18737.5,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P016",
+        "quantity": 100,
+        "unit_price": 107.0,
+        "net": 10700.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 25,
+        "unit_price": 139.5,
+        "net": 3487.5
+      },
+      {
+        "position": 3,
+        "product_id": "P012",
+        "quantity": 100,
+        "unit_price": 6.0,
+        "net": 600.0
+      },
+      {
+        "position": 4,
+        "product_id": "P010",
+        "quantity": 100,
+        "unit_price": 39.5,
+        "net": 3950.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Leclerc Rousset et Fils",
+    "customer_address": "4, avenue Adrienne Hervé, 33560 Humbert-sur-Jacquet, FR",
+    "customer_vat_id": "FR627048281",
+    "invoice_number": "INV-2026-021",
+    "invoice_date": "2026-10-17",
+    "due_date": "2026-12-01",
+    "payment_terms_days": 45,
+    "order_id": "O015",
+    "net": 18737.5,
+    "tax": 3488.13,
+    "gross": 22225.63,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P016",
+        "quantity": 100,
+        "unit_price": 107.0,
+        "tax_rate": 0.19,
+        "net": 10700.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 25,
+        "unit_price": 139.5,
+        "tax_rate": 0.19,
+        "net": 3487.5
+      },
+      {
+        "position": 3,
+        "product_id": "P012",
+        "quantity": 100,
+        "unit_price": 6.0,
+        "tax_rate": 0.07,
+        "net": 600.0
+      },
+      {
+        "position": 4,
+        "product_id": "P010",
+        "quantity": 100,
+        "unit_price": 39.5,
+        "tax_rate": 0.19,
+        "net": 3950.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E10",
+      "expected_treatment": "0% tax with reverse-charge note",
+      "found_treatment": "product tax rates, no note",
+      "lookup_chain": [
+        "customer C016 -> tax_status reverse_charge",
+        "required tax treatment"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_correction"
+}

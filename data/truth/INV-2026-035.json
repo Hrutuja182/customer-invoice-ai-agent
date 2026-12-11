@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-035",
+  "template": "D",
+  "order_id": "O046",
+  "contract_id": "K006",
+  "fields": {
+    "customer_name": "Jopich",
+    "customer_address": "Pärtzeltplatz 3-3, 73388 Nabburg, DE",
+    "customer_vat_id": "DE816184959",
+    "invoice_number": "INV-2026-035",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "payment_terms_days": 30,
+    "order_id": "O046",
+    "net": 21302.5,
+    "tax": 4047.48,
+    "gross": 25349.98,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P001",
+        "quantity": 20,
+        "unit_price": 139.5,
+        "net": 2790.0
+      },
+      {
+        "position": 2,
+        "product_id": "P006",
+        "quantity": 100,
+        "unit_price": 101.5,
+        "net": 10150.0
+      },
+      {
+        "position": 3,
+        "product_id": "P024",
+        "quantity": 25,
+        "unit_price": 82.5,
+        "net": 2062.5
+      },
+      {
+        "position": 4,
+        "product_id": "P030",
+        "quantity": 100,
+        "unit_price": 63.0,
+        "net": 6300.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Jopich",
+    "customer_address": "Pärtzeltplatz 3-3, 73388 Nabburg, DE",
+    "customer_vat_id": "DE816184959",
+    "invoice_number": "INV-2026-035",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "payment_terms_days": 30,
+    "order_id": "O046",
+    "net": 21302.5,
+    "tax": 4047.48,
+    "gross": 25349.98,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P001",
+        "quantity": 20,
+        "unit_price": 139.5,
+        "tax_rate": 0.19,
+        "net": 2790.0
+      },
+      {
+        "position": 2,
+        "product_id": "P006",
+        "quantity": 100,
+        "unit_price": 101.5,
+        "tax_rate": 0.19,
+        "net": 10150.0
+      },
+      {
+        "position": 3,
+        "product_id": "P024",
+        "quantity": 25,
+        "unit_price": 82.5,
+        "tax_rate": 0.19,
+        "net": 2062.5
+      },
+      {
+        "position": 4,
+        "product_id": "P030",
+        "quantity": 100,
+        "unit_price": 63.0,
+        "tax_rate": 0.19,
+        "net": 6300.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

@@ -1,0 +1,96 @@
+{
+  "invoice_id": "INV-2026-013",
+  "template": "B",
+  "order_id": "O061",
+  "contract_id": "K007",
+  "fields": {
+    "customer_name": "Kaul GmbH & Co. KG",
+    "customer_address": "Wellerstr. 0, 27088 Scheinfeld, DE",
+    "customer_vat_id": "DE310341316",
+    "invoice_number": "INV-2026-013",
+    "invoice_date": "2026-10-10",
+    "due_date": "2026-11-09",
+    "payment_terms_days": 30,
+    "order_id": "O061",
+    "net": 7330.5,
+    "tax": 1392.8,
+    "gross": 8723.3,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P008",
+        "quantity": 50,
+        "unit_price": 121.5,
+        "net": 6075.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 10,
+        "unit_price": 125.55,
+        "net": 1255.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Kaul GmbH & Co. KG",
+    "customer_address": "Wellerstr. 0, 27088 Scheinfeld, DE",
+    "customer_vat_id": "DE310341316",
+    "invoice_number": "INV-2026-013",
+    "invoice_date": "2026-10-10",
+    "due_date": "2026-11-09",
+    "payment_terms_days": 30,
+    "order_id": "O061",
+    "net": 8865.0,
+    "tax": 1684.35,
+    "gross": 10549.35,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P008",
+        "quantity": 50,
+        "unit_price": 121.5,
+        "tax_rate": 0.19,
+        "net": 6075.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 20,
+        "unit_price": 139.5,
+        "tax_rate": 0.19,
+        "net": 2790.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 8723.3,
+      "found_gross": 10217.34,
+      "difference": 1494.04,
+      "lookup_chain": [
+        "order O061 -> order lines",
+        "customer C007 -> contract K007 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    },
+    {
+      "type": "E9",
+      "line": 2,
+      "expected": 125.55,
+      "found": 139.5,
+      "lookup_chain": [
+        "customer C007 -> contract K007",
+        "discount percent or special price",
+        "product P001 list price 139.50",
+        "expected unit price 125.55"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

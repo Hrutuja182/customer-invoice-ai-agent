@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-003",
+  "template": "D",
+  "order_id": "O005",
+  "contract_id": "K014",
+  "fields": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-003",
+    "invoice_date": "2026-10-02",
+    "due_date": "2026-11-01",
+    "payment_terms_days": 30,
+    "order_id": "O005",
+    "net": 5425.0,
+    "tax": 1030.75,
+    "gross": 6455.75,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P027",
+        "quantity": 10,
+        "unit_price": 87.5,
+        "net": 875.0
+      },
+      {
+        "position": 2,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 63.0,
+        "net": 3150.0
+      },
+      {
+        "position": 3,
+        "product_id": "P018",
+        "quantity": 100,
+        "unit_price": 13.0,
+        "net": 1300.0
+      },
+      {
+        "position": 4,
+        "product_id": "P015",
+        "quantity": 25,
+        "unit_price": 4.0,
+        "net": 100.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-003",
+    "invoice_date": "2026-10-02",
+    "due_date": "2026-11-01",
+    "payment_terms_days": 30,
+    "order_id": "O005",
+    "net": 5425.0,
+    "tax": 1030.75,
+    "gross": 6455.75,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P027",
+        "quantity": 10,
+        "unit_price": 87.5,
+        "tax_rate": 0.19,
+        "net": 875.0
+      },
+      {
+        "position": 2,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 63.0,
+        "tax_rate": 0.19,
+        "net": 3150.0
+      },
+      {
+        "position": 3,
+        "product_id": "P018",
+        "quantity": 100,
+        "unit_price": 13.0,
+        "tax_rate": 0.19,
+        "net": 1300.0
+      },
+      {
+        "position": 4,
+        "product_id": "P015",
+        "quantity": 25,
+        "unit_price": 4.0,
+        "tax_rate": 0.19,
+        "net": 100.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

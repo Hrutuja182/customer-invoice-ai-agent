@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-031",
+  "template": "D",
+  "order_id": "O009",
+  "contract_id": "K010",
+  "fields": {
+    "customer_name": "Bloch van der Dussen GmbH & Co. OHG",
+    "customer_address": "Ladeckgasse 326, 70086 Angermünde, DE",
+    "customer_vat_id": "DE350305641",
+    "invoice_number": "INV-2026-031",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-24",
+    "payment_terms_days": 30,
+    "order_id": "O009",
+    "net": 8142.75,
+    "tax": 1547.12,
+    "gross": 9689.87,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 40,
+        "unit_price": 39.6,
+        "net": 1584.0
+      },
+      {
+        "position": 2,
+        "product_id": "P024",
+        "quantity": 40,
+        "unit_price": 74.25,
+        "net": 2970.0
+      },
+      {
+        "position": 3,
+        "product_id": "P029",
+        "quantity": 20,
+        "unit_price": 65.25,
+        "net": 1305.0
+      },
+      {
+        "position": 4,
+        "product_id": "P006",
+        "quantity": 25,
+        "unit_price": 91.35,
+        "net": 2283.75
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Bloch van der Dussen GmbH & Co. OHG",
+    "customer_address": "Ladeckgasse 326, 70086 Angermünde, DE",
+    "customer_vat_id": "DE350305641",
+    "invoice_number": "INV-2026-031",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-24",
+    "payment_terms_days": 30,
+    "order_id": "O009",
+    "net": 8142.75,
+    "tax": 1547.12,
+    "gross": 9689.87,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 40,
+        "unit_price": 39.6,
+        "tax_rate": 0.19,
+        "net": 1584.0
+      },
+      {
+        "position": 2,
+        "product_id": "P024",
+        "quantity": 40,
+        "unit_price": 74.25,
+        "tax_rate": 0.19,
+        "net": 2970.0
+      },
+      {
+        "position": 3,
+        "product_id": "P029",
+        "quantity": 20,
+        "unit_price": 65.25,
+        "tax_rate": 0.19,
+        "net": 1305.0
+      },
+      {
+        "position": 4,
+        "product_id": "P006",
+        "quantity": 25,
+        "unit_price": 91.35,
+        "tax_rate": 0.19,
+        "net": 2283.75
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

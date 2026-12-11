@@ -1,0 +1,55 @@
+{
+  "invoice_id": "INV-2026-019",
+  "template": "D",
+  "order_id": "O041",
+  "contract_id": "K018",
+  "fields": {
+    "customer_name": "Holzinger Pollak AG",
+    "customer_address": "Pauline-Maierhofer-Ring 122, 7030 Zeltweg, AT",
+    "customer_vat_id": "AT095701543",
+    "invoice_number": "INV-2026-019",
+    "invoice_date": "2026-10-15",
+    "due_date": "2026-11-29",
+    "payment_terms_days": 45,
+    "order_id": "O041",
+    "net": 57.0,
+    "tax": 0.0,
+    "gross": 57.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P012",
+        "quantity": 10,
+        "unit_price": 5.7,
+        "net": 57.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Holzinger Pollak AG",
+    "customer_address": "Pauline-Maierhofer-Ring 122, 7030 Zeltweg, AT",
+    "customer_vat_id": "AT095701543",
+    "invoice_number": "INV-2026-019",
+    "invoice_date": "2026-10-15",
+    "due_date": "2026-11-29",
+    "payment_terms_days": 45,
+    "order_id": "O041",
+    "net": 57.0,
+    "tax": 0.0,
+    "gross": 57.0,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P012",
+        "quantity": 10,
+        "unit_price": 5.7,
+        "tax_rate": 0.0,
+        "net": 57.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 3,
+  "expected_recommendation": "ready_to_send"
+}

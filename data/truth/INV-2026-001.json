@@ -1,0 +1,85 @@
+{
+  "invoice_id": "INV-2026-001",
+  "template": "B",
+  "order_id": "O016",
+  "contract_id": "K014",
+  "fields": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-001",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "payment_terms_days": 30,
+    "order_id": "O016",
+    "net": 16925.0,
+    "tax": 3215.75,
+    "gross": 20140.75,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 50,
+        "unit_price": 109.5,
+        "net": 5475.0
+      },
+      {
+        "position": 2,
+        "product_id": "P008",
+        "quantity": 20,
+        "unit_price": 135.0,
+        "net": 2700.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 100,
+        "unit_price": 87.5,
+        "net": 8750.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-001",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "payment_terms_days": 30,
+    "order_id": "O016",
+    "net": 16925.0,
+    "tax": 3215.75,
+    "gross": 20140.75,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 50,
+        "unit_price": 109.5,
+        "tax_rate": 0.19,
+        "net": 5475.0
+      },
+      {
+        "position": 2,
+        "product_id": "P008",
+        "quantity": 20,
+        "unit_price": 135.0,
+        "tax_rate": 0.19,
+        "net": 2700.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 100,
+        "unit_price": 87.5,
+        "tax_rate": 0.19,
+        "net": 8750.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

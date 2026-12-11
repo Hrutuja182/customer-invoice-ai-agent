@@ -1,0 +1,70 @@
+{
+  "invoice_id": "INV-2026-009",
+  "template": "B",
+  "order_id": "O007",
+  "contract_id": "K014",
+  "fields": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-009",
+    "invoice_date": "2026-10-07",
+    "due_date": "2026-11-06",
+    "payment_terms_days": 30,
+    "order_id": "O007",
+    "net": 1277.5,
+    "tax": 242.73,
+    "gross": 1520.23,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P030",
+        "quantity": 5,
+        "unit_price": 63.0,
+        "net": 315.0
+      },
+      {
+        "position": 2,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 38.5,
+        "net": 962.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Atzler",
+    "customer_address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "customer_vat_id": "DE269166978",
+    "invoice_number": "INV-2026-009",
+    "invoice_date": "2026-10-07",
+    "due_date": "2026-11-06",
+    "payment_terms_days": 30,
+    "order_id": "O007",
+    "net": 1277.5,
+    "tax": 242.73,
+    "gross": 1520.23,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P030",
+        "quantity": 5,
+        "unit_price": 63.0,
+        "tax_rate": 0.19,
+        "net": 315.0
+      },
+      {
+        "position": 2,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 38.5,
+        "tax_rate": 0.19,
+        "net": 962.5
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

@@ -1,0 +1,1041 @@
+[
+  {
+    "order_id": "O001",
+    "customer_id": "C012",
+    "order_date": "2026-09-23",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 20
+      },
+      {
+        "product_id": "P003",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O002",
+    "customer_id": "C004",
+    "order_date": "2026-09-13",
+    "lines": [
+      {
+        "product_id": "P027",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O003",
+    "customer_id": "C007",
+    "order_date": "2026-08-09",
+    "lines": [
+      {
+        "product_id": "P027",
+        "quantity": 25
+      },
+      {
+        "product_id": "P030",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O004",
+    "customer_id": "C016",
+    "order_date": "2026-10-25",
+    "lines": [
+      {
+        "product_id": "P024",
+        "quantity": 10
+      },
+      {
+        "product_id": "P006",
+        "quantity": 40
+      },
+      {
+        "product_id": "P027",
+        "quantity": 40
+      },
+      {
+        "product_id": "P015",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O005",
+    "customer_id": "C014",
+    "order_date": "2026-08-27",
+    "lines": [
+      {
+        "product_id": "P027",
+        "quantity": 10
+      },
+      {
+        "product_id": "P030",
+        "quantity": 50
+      },
+      {
+        "product_id": "P018",
+        "quantity": 100
+      },
+      {
+        "product_id": "P015",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O006",
+    "customer_id": "C007",
+    "order_date": "2026-07-29",
+    "lines": [
+      {
+        "product_id": "P028",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O007",
+    "customer_id": "C014",
+    "order_date": "2026-07-18",
+    "lines": [
+      {
+        "product_id": "P030",
+        "quantity": 5
+      },
+      {
+        "product_id": "P028",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O008",
+    "customer_id": "C019",
+    "order_date": "2026-07-20",
+    "lines": [
+      {
+        "product_id": "P007",
+        "quantity": 5
+      },
+      {
+        "product_id": "P027",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O009",
+    "customer_id": "C010",
+    "order_date": "2026-09-09",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 40
+      },
+      {
+        "product_id": "P024",
+        "quantity": 40
+      },
+      {
+        "product_id": "P029",
+        "quantity": 20
+      },
+      {
+        "product_id": "P006",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O010",
+    "customer_id": "C018",
+    "order_date": "2026-10-04",
+    "lines": [
+      {
+        "product_id": "P016",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O011",
+    "customer_id": "C012",
+    "order_date": "2026-08-30",
+    "lines": [
+      {
+        "product_id": "P005",
+        "quantity": 5
+      },
+      {
+        "product_id": "P001",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O012",
+    "customer_id": "C004",
+    "order_date": "2026-09-08",
+    "lines": [
+      {
+        "product_id": "P018",
+        "quantity": 5
+      },
+      {
+        "product_id": "P023",
+        "quantity": 5
+      },
+      {
+        "product_id": "P014",
+        "quantity": 50
+      },
+      {
+        "product_id": "P001",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O013",
+    "customer_id": "C017",
+    "order_date": "2026-08-23",
+    "lines": [
+      {
+        "product_id": "P011",
+        "quantity": 25
+      },
+      {
+        "product_id": "P007",
+        "quantity": 20
+      },
+      {
+        "product_id": "P015",
+        "quantity": 100
+      },
+      {
+        "product_id": "P025",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O014",
+    "customer_id": "C013",
+    "order_date": "2026-08-01",
+    "lines": [
+      {
+        "product_id": "P023",
+        "quantity": 25
+      },
+      {
+        "product_id": "P013",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O015",
+    "customer_id": "C016",
+    "order_date": "2026-08-23",
+    "lines": [
+      {
+        "product_id": "P016",
+        "quantity": 100
+      },
+      {
+        "product_id": "P001",
+        "quantity": 25
+      },
+      {
+        "product_id": "P012",
+        "quantity": 100
+      },
+      {
+        "product_id": "P010",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O016",
+    "customer_id": "C014",
+    "order_date": "2026-10-08",
+    "lines": [
+      {
+        "product_id": "P025",
+        "quantity": 50
+      },
+      {
+        "product_id": "P008",
+        "quantity": 20
+      },
+      {
+        "product_id": "P027",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O017",
+    "customer_id": "C011",
+    "order_date": "2026-10-24",
+    "lines": [
+      {
+        "product_id": "P015",
+        "quantity": 40
+      },
+      {
+        "product_id": "P022",
+        "quantity": 25
+      },
+      {
+        "product_id": "P007",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O018",
+    "customer_id": "C003",
+    "order_date": "2026-08-03",
+    "lines": [
+      {
+        "product_id": "P002",
+        "quantity": 100
+      },
+      {
+        "product_id": "P001",
+        "quantity": 10
+      },
+      {
+        "product_id": "P011",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O019",
+    "customer_id": "C006",
+    "order_date": "2026-07-14",
+    "lines": [
+      {
+        "product_id": "P009",
+        "quantity": 100
+      },
+      {
+        "product_id": "P006",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O020",
+    "customer_id": "C002",
+    "order_date": "2026-09-30",
+    "lines": [
+      {
+        "product_id": "P009",
+        "quantity": 40
+      },
+      {
+        "product_id": "P010",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O021",
+    "customer_id": "C017",
+    "order_date": "2026-08-03",
+    "lines": [
+      {
+        "product_id": "P028",
+        "quantity": 10
+      },
+      {
+        "product_id": "P015",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O022",
+    "customer_id": "C016",
+    "order_date": "2026-09-01",
+    "lines": [
+      {
+        "product_id": "P016",
+        "quantity": 20
+      },
+      {
+        "product_id": "P008",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O023",
+    "customer_id": "C005",
+    "order_date": "2026-10-12",
+    "lines": [
+      {
+        "product_id": "P020",
+        "quantity": 10
+      },
+      {
+        "product_id": "P024",
+        "quantity": 100
+      },
+      {
+        "product_id": "P005",
+        "quantity": 10
+      },
+      {
+        "product_id": "P030",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O024",
+    "customer_id": "C008",
+    "order_date": "2026-09-04",
+    "lines": [
+      {
+        "product_id": "P028",
+        "quantity": 20
+      },
+      {
+        "product_id": "P003",
+        "quantity": 20
+      },
+      {
+        "product_id": "P025",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O025",
+    "customer_id": "C005",
+    "order_date": "2026-08-16",
+    "lines": [
+      {
+        "product_id": "P014",
+        "quantity": 5
+      },
+      {
+        "product_id": "P005",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O026",
+    "customer_id": "C011",
+    "order_date": "2026-09-22",
+    "lines": [
+      {
+        "product_id": "P010",
+        "quantity": 100
+      },
+      {
+        "product_id": "P007",
+        "quantity": 40
+      },
+      {
+        "product_id": "P014",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O027",
+    "customer_id": "C002",
+    "order_date": "2026-08-03",
+    "lines": [
+      {
+        "product_id": "P029",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O028",
+    "customer_id": "C017",
+    "order_date": "2026-08-24",
+    "lines": [
+      {
+        "product_id": "P003",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O029",
+    "customer_id": "C010",
+    "order_date": "2026-08-09",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 50
+      },
+      {
+        "product_id": "P028",
+        "quantity": 20
+      },
+      {
+        "product_id": "P004",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O030",
+    "customer_id": "C005",
+    "order_date": "2026-09-10",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 20
+      },
+      {
+        "product_id": "P004",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O031",
+    "customer_id": "C015",
+    "order_date": "2026-07-03",
+    "lines": [
+      {
+        "product_id": "P002",
+        "quantity": 25
+      },
+      {
+        "product_id": "P007",
+        "quantity": 100
+      },
+      {
+        "product_id": "P027",
+        "quantity": 40
+      },
+      {
+        "product_id": "P014",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O032",
+    "customer_id": "C001",
+    "order_date": "2026-08-17",
+    "lines": [
+      {
+        "product_id": "P029",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O033",
+    "customer_id": "C008",
+    "order_date": "2026-09-13",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 5
+      },
+      {
+        "product_id": "P027",
+        "quantity": 5
+      },
+      {
+        "product_id": "P018",
+        "quantity": 20
+      },
+      {
+        "product_id": "P011",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O034",
+    "customer_id": "C012",
+    "order_date": "2026-07-29",
+    "lines": [
+      {
+        "product_id": "P003",
+        "quantity": 10
+      },
+      {
+        "product_id": "P027",
+        "quantity": 50
+      },
+      {
+        "product_id": "P025",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O035",
+    "customer_id": "C016",
+    "order_date": "2026-09-24",
+    "lines": [
+      {
+        "product_id": "P013",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O036",
+    "customer_id": "C009",
+    "order_date": "2026-09-29",
+    "lines": [
+      {
+        "product_id": "P020",
+        "quantity": 40
+      },
+      {
+        "product_id": "P017",
+        "quantity": 10
+      },
+      {
+        "product_id": "P004",
+        "quantity": 20
+      },
+      {
+        "product_id": "P013",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O037",
+    "customer_id": "C010",
+    "order_date": "2026-09-24",
+    "lines": [
+      {
+        "product_id": "P011",
+        "quantity": 40
+      },
+      {
+        "product_id": "P013",
+        "quantity": 10
+      },
+      {
+        "product_id": "P023",
+        "quantity": 10
+      },
+      {
+        "product_id": "P010",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O038",
+    "customer_id": "C012",
+    "order_date": "2026-10-22",
+    "lines": [
+      {
+        "product_id": "P015",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O039",
+    "customer_id": "C008",
+    "order_date": "2026-10-09",
+    "lines": [
+      {
+        "product_id": "P002",
+        "quantity": 25
+      },
+      {
+        "product_id": "P004",
+        "quantity": 20
+      },
+      {
+        "product_id": "P020",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O040",
+    "customer_id": "C001",
+    "order_date": "2026-09-09",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O041",
+    "customer_id": "C018",
+    "order_date": "2026-09-22",
+    "lines": [
+      {
+        "product_id": "P012",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O042",
+    "customer_id": "C003",
+    "order_date": "2026-10-15",
+    "lines": [
+      {
+        "product_id": "P009",
+        "quantity": 5
+      },
+      {
+        "product_id": "P029",
+        "quantity": 5
+      },
+      {
+        "product_id": "P030",
+        "quantity": 50
+      },
+      {
+        "product_id": "P028",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O043",
+    "customer_id": "C013",
+    "order_date": "2026-07-07",
+    "lines": [
+      {
+        "product_id": "P026",
+        "quantity": 40
+      },
+      {
+        "product_id": "P023",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O044",
+    "customer_id": "C018",
+    "order_date": "2026-07-06",
+    "lines": [
+      {
+        "product_id": "P025",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O045",
+    "customer_id": "C020",
+    "order_date": "2026-09-30",
+    "lines": [
+      {
+        "product_id": "P023",
+        "quantity": 10
+      },
+      {
+        "product_id": "P009",
+        "quantity": 40
+      },
+      {
+        "product_id": "P025",
+        "quantity": 40
+      },
+      {
+        "product_id": "P012",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O046",
+    "customer_id": "C006",
+    "order_date": "2026-09-24",
+    "lines": [
+      {
+        "product_id": "P001",
+        "quantity": 20
+      },
+      {
+        "product_id": "P006",
+        "quantity": 100
+      },
+      {
+        "product_id": "P024",
+        "quantity": 25
+      },
+      {
+        "product_id": "P030",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O047",
+    "customer_id": "C014",
+    "order_date": "2026-10-13",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 20
+      },
+      {
+        "product_id": "P017",
+        "quantity": 100
+      },
+      {
+        "product_id": "P018",
+        "quantity": 25
+      },
+      {
+        "product_id": "P020",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O048",
+    "customer_id": "C015",
+    "order_date": "2026-07-30",
+    "lines": [
+      {
+        "product_id": "P011",
+        "quantity": 5
+      },
+      {
+        "product_id": "P029",
+        "quantity": 10
+      },
+      {
+        "product_id": "P018",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O049",
+    "customer_id": "C019",
+    "order_date": "2026-09-11",
+    "lines": [
+      {
+        "product_id": "P005",
+        "quantity": 50
+      },
+      {
+        "product_id": "P016",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O050",
+    "customer_id": "C002",
+    "order_date": "2026-10-04",
+    "lines": [
+      {
+        "product_id": "P029",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "order_id": "O051",
+    "customer_id": "C005",
+    "order_date": "2026-07-27",
+    "lines": [
+      {
+        "product_id": "P029",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O052",
+    "customer_id": "C015",
+    "order_date": "2026-08-29",
+    "lines": [
+      {
+        "product_id": "P023",
+        "quantity": 25
+      },
+      {
+        "product_id": "P005",
+        "quantity": 25
+      },
+      {
+        "product_id": "P007",
+        "quantity": 20
+      },
+      {
+        "product_id": "P003",
+        "quantity": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O053",
+    "customer_id": "C009",
+    "order_date": "2026-10-26",
+    "lines": [
+      {
+        "product_id": "P012",
+        "quantity": 5
+      },
+      {
+        "product_id": "P014",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O054",
+    "customer_id": "C009",
+    "order_date": "2026-10-03",
+    "lines": [
+      {
+        "product_id": "P001",
+        "quantity": 40
+      },
+      {
+        "product_id": "P017",
+        "quantity": 50
+      },
+      {
+        "product_id": "P030",
+        "quantity": 50
+      },
+      {
+        "product_id": "P026",
+        "quantity": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O055",
+    "customer_id": "C015",
+    "order_date": "2026-08-04",
+    "lines": [
+      {
+        "product_id": "P021",
+        "quantity": 5
+      },
+      {
+        "product_id": "P008",
+        "quantity": 50
+      },
+      {
+        "product_id": "P009",
+        "quantity": 20
+      },
+      {
+        "product_id": "P015",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "order_id": "O056",
+    "customer_id": "C013",
+    "order_date": "2026-10-19",
+    "lines": [
+      {
+        "product_id": "P021",
+        "quantity": 5
+      },
+      {
+        "product_id": "P023",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O057",
+    "customer_id": "C020",
+    "order_date": "2026-07-21",
+    "lines": [
+      {
+        "product_id": "P025",
+        "quantity": 100
+      }
+    ]
+  },
+  {
+    "order_id": "O058",
+    "customer_id": "C001",
+    "order_date": "2026-09-17",
+    "lines": [
+      {
+        "product_id": "P006",
+        "quantity": 40
+      },
+      {
+        "product_id": "P015",
+        "quantity": 50
+      },
+      {
+        "product_id": "P027",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O059",
+    "customer_id": "C013",
+    "order_date": "2026-07-29",
+    "lines": [
+      {
+        "product_id": "P025",
+        "quantity": 25
+      }
+    ]
+  },
+  {
+    "order_id": "O060",
+    "customer_id": "C003",
+    "order_date": "2026-09-03",
+    "lines": [
+      {
+        "product_id": "P022",
+        "quantity": 100
+      },
+      {
+        "product_id": "P021",
+        "quantity": 20
+      }
+    ]
+  },
+  {
+    "order_id": "O061",
+    "customer_id": "C007",
+    "order_date": "2026-08-21",
+    "lines": [
+      {
+        "product_id": "P008",
+        "quantity": 50
+      },
+      {
+        "product_id": "P001",
+        "quantity": 10
+      }
+    ]
+  }
+]

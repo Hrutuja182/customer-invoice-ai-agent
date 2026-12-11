@@ -1,0 +1,80 @@
+{
+  "invoice_id": "INV-2026-014",
+  "template": "C",
+  "order_id": "O060",
+  "contract_id": "K003",
+  "fields": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-014",
+    "invoice_date": "2026-10-11",
+    "due_date": "2026-11-25",
+    "payment_terms_days": 45,
+    "order_id": "O060",
+    "net": 5970.0,
+    "tax": 1134.3,
+    "gross": 7104.3,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 100,
+        "unit_price": 44.0,
+        "net": 4400.0
+      },
+      {
+        "position": 2,
+        "product_id": "P021",
+        "quantity": 20,
+        "unit_price": 78.5,
+        "net": 1570.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-014",
+    "invoice_date": "2026-10-11",
+    "due_date": "2026-11-25",
+    "payment_terms_days": 45,
+    "order_id": "O060",
+    "net": 7070.0,
+    "tax": 1343.3,
+    "gross": 8413.3,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 100,
+        "unit_price": 55.0,
+        "tax_rate": 0.19,
+        "net": 5500.0
+      },
+      {
+        "position": 2,
+        "product_id": "P021",
+        "quantity": 20,
+        "unit_price": 78.5,
+        "tax_rate": 0.19,
+        "net": 1570.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E3",
+      "line": 1,
+      "expected": 44.0,
+      "found": 55.0,
+      "lookup_chain": [
+        "product P022 -> list price 44.00"
+      ]
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

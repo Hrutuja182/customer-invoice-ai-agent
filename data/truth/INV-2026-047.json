@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-047",
+  "template": "D",
+  "order_id": "O013",
+  "contract_id": "K017",
+  "fields": {
+    "customer_name": "Flink & van Laarhoven",
+    "customer_address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "customer_vat_id": "NL489325288",
+    "invoice_number": "INV-2026-047",
+    "invoice_date": "2026-11-06",
+    "due_date": "2026-12-06",
+    "payment_terms_days": 30,
+    "order_id": "O013",
+    "net": 12182.0,
+    "tax": 0.0,
+    "gross": 12182.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P011",
+        "quantity": 25,
+        "unit_price": 11.88,
+        "net": 297.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 20,
+        "unit_price": 55.1,
+        "net": 1102.0
+      },
+      {
+        "position": 3,
+        "product_id": "P015",
+        "quantity": 100,
+        "unit_price": 3.8,
+        "net": 380.0
+      },
+      {
+        "position": 4,
+        "product_id": "P025",
+        "quantity": 100,
+        "unit_price": 104.03,
+        "net": 10403.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Flink & van Laarhoven",
+    "customer_address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "customer_vat_id": "NL489325288",
+    "invoice_number": "INV-2026-047",
+    "invoice_date": "2026-11-06",
+    "due_date": "2026-12-06",
+    "payment_terms_days": 30,
+    "order_id": "O013",
+    "net": 12182.0,
+    "tax": 0.0,
+    "gross": 12182.0,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P011",
+        "quantity": 25,
+        "unit_price": 11.88,
+        "tax_rate": 0.0,
+        "net": 297.0
+      },
+      {
+        "position": 2,
+        "product_id": "P007",
+        "quantity": 20,
+        "unit_price": 55.1,
+        "tax_rate": 0.0,
+        "net": 1102.0
+      },
+      {
+        "position": 3,
+        "product_id": "P015",
+        "quantity": 100,
+        "unit_price": 3.8,
+        "tax_rate": 0.0,
+        "net": 380.0
+      },
+      {
+        "position": 4,
+        "product_id": "P025",
+        "quantity": 100,
+        "unit_price": 104.03,
+        "tax_rate": 0.0,
+        "net": 10403.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 3,
+  "expected_recommendation": "ready_to_send"
+}

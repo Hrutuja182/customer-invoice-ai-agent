@@ -1,0 +1,63 @@
+{
+  "invoice_id": "INV-2026-045",
+  "template": "B",
+  "order_id": "O038",
+  "contract_id": "K012",
+  "fields": {
+    "customer_name": "Mangold KG",
+    "customer_address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "customer_vat_id": "DE238849696",
+    "invoice_number": "INV-2026-045",
+    "invoice_date": "2026-11-05",
+    "due_date": "2026-12-05",
+    "payment_terms_days": 30,
+    "order_id": "O038",
+    "net": 100.0,
+    "tax": 19.0,
+    "gross": 119.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P015",
+        "quantity": 25,
+        "unit_price": 4.0,
+        "net": 100.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Mangold KG",
+    "customer_address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "customer_vat_id": "DE238849696",
+    "invoice_number": "INV-2026-045",
+    "invoice_date": "2026-11-05",
+    "due_date": "2026-12-05",
+    "payment_terms_days": 30,
+    "order_id": "O038",
+    "net": 100.0,
+    "tax": 19.0,
+    "gross": 119.0,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P015",
+        "quantity": 25,
+        "unit_price": 4.0,
+        "tax_rate": 0.19,
+        "net": 100.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E7",
+      "original_invoice_id": "INV-2026-026",
+      "lookup_chain": [
+        "log of processed invoices -> same order, items and amounts"
+      ]
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_human_review"
+}

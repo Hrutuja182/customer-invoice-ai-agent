@@ -1,0 +1,62 @@
+{
+  "invoice_id": "INV-2026-039",
+  "template": "D",
+  "order_id": "O050",
+  "contract_id": "K002",
+  "fields": {
+    "customer_name": "Pölitz Riehl Stiftung & Co. KG",
+    "customer_address": "Raik-Hecker-Ring 3, 90128 Uelzen, DE",
+    "customer_vat_id": "DE960013389",
+    "invoice_number": "INV-2026-039",
+    "invoice_date": "2026-10-31",
+    "due_date": "2026-11-30",
+    "payment_terms_days": 30,
+    "order_id": "O050",
+    "net": 362.5,
+    "tax": 68.88,
+    "gross": 431.38,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P029",
+        "quantity": 5,
+        "unit_price": 72.5,
+        "net": 362.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Pölitz Riehl Stiftung & Co. KG",
+    "customer_address": "Raik-Hecker-Ring 3, 90128 Uelzen, DE",
+    "customer_vat_id": "DE960013268",
+    "invoice_number": "INV-2026-039",
+    "invoice_date": "2026-10-31",
+    "due_date": "2026-11-30",
+    "payment_terms_days": 30,
+    "order_id": "O050",
+    "net": 362.5,
+    "tax": 68.88,
+    "gross": 431.38,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P029",
+        "quantity": 5,
+        "unit_price": 72.5,
+        "tax_rate": 0.19,
+        "net": 362.5
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E5",
+      "field": "vat_id",
+      "expected": "DE960013389",
+      "found": "DE960013268"
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

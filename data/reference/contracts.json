@@ -1,0 +1,203 @@
+[
+  {
+    "contract_id": "K001",
+    "customer_id": "C001",
+    "discount_percent": 0,
+    "payment_terms_days": 14,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P012": 5.1,
+      "P014": 76.08
+    }
+  },
+  {
+    "contract_id": "K002",
+    "customer_id": "C002",
+    "discount_percent": 0,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P026": 106.0,
+      "P028": 30.8
+    }
+  },
+  {
+    "contract_id": "K003",
+    "customer_id": "C003",
+    "discount_percent": 0,
+    "payment_terms_days": 45,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K004",
+    "customer_id": "C004",
+    "discount_percent": 0,
+    "payment_terms_days": 14,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P008": 108.0,
+      "P028": 32.73
+    }
+  },
+  {
+    "contract_id": "K005",
+    "customer_id": "C005",
+    "discount_percent": 0,
+    "payment_terms_days": 14,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K006",
+    "customer_id": "C006",
+    "discount_percent": 0,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K007",
+    "customer_id": "C007",
+    "discount_percent": 10,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K008",
+    "customer_id": "C008",
+    "discount_percent": 0,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K009",
+    "customer_id": "C009",
+    "discount_percent": 10,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K010",
+    "customer_id": "C010",
+    "discount_percent": 10,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K011",
+    "customer_id": "C011",
+    "discount_percent": 10,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K012",
+    "customer_id": "C012",
+    "discount_percent": 0,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P002": 102.6
+    }
+  },
+  {
+    "contract_id": "K013",
+    "customer_id": "C013",
+    "discount_percent": 0,
+    "payment_terms_days": 60,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P017": 10.35,
+      "P030": 50.4
+    }
+  },
+  {
+    "contract_id": "K014",
+    "customer_id": "C014",
+    "discount_percent": 0,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P003": 94.05
+    }
+  },
+  {
+    "contract_id": "K015",
+    "customer_id": "C015",
+    "discount_percent": 0,
+    "payment_terms_days": 60,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K016",
+    "customer_id": "C016",
+    "discount_percent": 0,
+    "payment_terms_days": 45,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K017",
+    "customer_id": "C017",
+    "discount_percent": 5,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  },
+  {
+    "contract_id": "K018",
+    "customer_id": "C018",
+    "discount_percent": 5,
+    "payment_terms_days": 45,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P008": 114.75,
+      "P009": 55.6
+    }
+  },
+  {
+    "contract_id": "K019",
+    "customer_id": "C019",
+    "discount_percent": 0,
+    "payment_terms_days": 14,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {
+      "P001": 118.58
+    }
+  },
+  {
+    "contract_id": "K020",
+    "customer_id": "C020",
+    "discount_percent": 5,
+    "payment_terms_days": 30,
+    "valid_from": "2026-01-01",
+    "valid_until": "2026-12-31",
+    "special_prices": {}
+  }
+]

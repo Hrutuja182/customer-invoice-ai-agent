@@ -1,0 +1,162 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Hörle Stiftung & Co. KG",
+    "address": "Koch IIweg 87, 86959 Leipziger Land, DE",
+    "country": "DE",
+    "vat_id": "DE104332181",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Pölitz Riehl Stiftung & Co. KG",
+    "address": "Raik-Hecker-Ring 3, 90128 Uelzen, DE",
+    "country": "DE",
+    "vat_id": "DE960013389",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Lindau Neuschäfer GbR",
+    "address": "Kambsgasse 17, 41409 Demmin, DE",
+    "country": "DE",
+    "vat_id": "DE083863794",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Kuhl AG",
+    "address": "Corina-Renner-Gasse 1, 00284 Warendorf, DE",
+    "country": "DE",
+    "vat_id": "DE026542351",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Bolnbach Losekann KG",
+    "address": "Hertrampfstr. 7-1, 01047 Herford, DE",
+    "country": "DE",
+    "vat_id": "DE161559407",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Jopich",
+    "address": "Pärtzeltplatz 3-3, 73388 Nabburg, DE",
+    "country": "DE",
+    "vat_id": "DE816184959",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Kaul GmbH & Co. KG",
+    "address": "Wellerstr. 0, 27088 Scheinfeld, DE",
+    "country": "DE",
+    "vat_id": "DE310341316",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Hethur Knappe KGaA",
+    "address": "Wilmsring 68, 81251 Herzberg, DE",
+    "country": "DE",
+    "vat_id": "DE475255341",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Paffrath KG",
+    "address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "country": "DE",
+    "vat_id": "DE928327648",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Bloch van der Dussen GmbH & Co. OHG",
+    "address": "Ladeckgasse 326, 70086 Angermünde, DE",
+    "country": "DE",
+    "vat_id": "DE350305641",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Hande",
+    "address": "Truppstr. 17/30, 24020 Geldern, DE",
+    "country": "DE",
+    "vat_id": "DE395376724",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Mangold KG",
+    "address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "country": "DE",
+    "vat_id": "DE238849696",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Gunpf AG & Co. KG",
+    "address": "Jutta-Gorlitz-Ring 85, 68656 Senftenberg, DE",
+    "country": "DE",
+    "vat_id": "DE532871012",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Atzler",
+    "address": "Wilmsenstr. 4-2, 91549 Aschaffenburg, DE",
+    "country": "DE",
+    "vat_id": "DE269166978",
+    "tax_status": "domestic"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Holmberg AB",
+    "address": "Industrivägen 60, 78956 Alingsås, SE",
+    "country": "SE",
+    "vat_id": "SE480184514",
+    "tax_status": "reverse_charge"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Leclerc Rousset et Fils",
+    "address": "4, avenue Adrienne Hervé, 33560 Humbert-sur-Jacquet, FR",
+    "country": "FR",
+    "vat_id": "FR627048281",
+    "tax_status": "reverse_charge"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Flink & van Laarhoven",
+    "address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "country": "NL",
+    "vat_id": "NL489325288",
+    "tax_status": "reverse_charge"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Holzinger Pollak AG",
+    "address": "Pauline-Maierhofer-Ring 122, 7030 Zeltweg, AT",
+    "country": "AT",
+    "vat_id": "AT095701543",
+    "tax_status": "reverse_charge"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Faggiani-Volta e figli",
+    "address": "Rotonda Babato, 285 Piano 2, 14055 Monteleone Di Spoleto, IT",
+    "country": "IT",
+    "vat_id": "IT039117182",
+    "tax_status": "reverse_charge"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Comercializadora Gárate S.L.N.E",
+    "address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "country": "ES",
+    "vat_id": "ES278248963",
+    "tax_status": "reverse_charge"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "invoice_id": "INV-2026-017",
+  "template": "B",
+  "order_id": "O059",
+  "contract_id": "K013",
+  "fields": {
+    "customer_name": "Gunpf AG & Co. KG",
+    "customer_address": "Jutta-Gorlitz-Ring 85, 68656 Senftenberg, DE",
+    "customer_vat_id": "DE532871012",
+    "invoice_number": "INV-2026-017",
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-12-12",
+    "payment_terms_days": 60,
+    "order_id": "O059",
+    "net": 2737.5,
+    "tax": 520.13,
+    "gross": 3257.63,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 25,
+        "unit_price": 109.5,
+        "net": 2737.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Gunpf AG & Co. KG",
+    "customer_address": "Jutta-Gorlitz-Ring 85, 68656 Senftenberg, DE",
+    "customer_vat_id": "DE532871012",
+    "invoice_number": "INV-2026-017",
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-12-12",
+    "payment_terms_days": 60,
+    "order_id": "O059",
+    "net": 2737.5,
+    "tax": 520.13,
+    "gross": 3257.63,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 25,
+        "unit_price": 109.5,
+        "tax_rate": 0.19,
+        "net": 3011.25
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E2",
+      "location": "line 1 net",
+      "expected": 2737.5,
+      "found": 3011.25
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

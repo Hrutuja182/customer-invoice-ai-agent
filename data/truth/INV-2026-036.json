@@ -1,0 +1,55 @@
+{
+  "invoice_id": "INV-2026-036",
+  "template": "A",
+  "order_id": "O002",
+  "contract_id": "K004",
+  "fields": {
+    "customer_name": "Kuhl AG",
+    "customer_address": "Corina-Renner-Gasse 1, 00284 Warendorf, DE",
+    "customer_vat_id": "DE026542351",
+    "invoice_number": "INV-2026-036",
+    "invoice_date": "2026-10-29",
+    "due_date": "2026-11-12",
+    "payment_terms_days": 14,
+    "order_id": "O002",
+    "net": 1750.0,
+    "tax": 332.5,
+    "gross": 2082.5,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P027",
+        "quantity": 20,
+        "unit_price": 87.5,
+        "net": 1750.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Kuhl AG",
+    "customer_address": "Corina-Renner-Gasse 1, 00284 Warendorf, DE",
+    "customer_vat_id": "DE026542351",
+    "invoice_number": "INV-2026-036",
+    "invoice_date": "2026-10-29",
+    "due_date": "2026-11-12",
+    "payment_terms_days": 14,
+    "order_id": "O002",
+    "net": 1750.0,
+    "tax": 332.5,
+    "gross": 2082.5,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P027",
+        "quantity": 20,
+        "unit_price": 87.5,
+        "tax_rate": 0.19,
+        "net": 1750.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

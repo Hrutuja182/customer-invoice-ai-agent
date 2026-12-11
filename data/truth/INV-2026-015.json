@@ -1,0 +1,70 @@
+{
+  "invoice_id": "INV-2026-015",
+  "template": "D",
+  "order_id": "O053",
+  "contract_id": "K009",
+  "fields": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-015",
+    "invoice_date": "2026-10-12",
+    "due_date": "2026-11-11",
+    "payment_terms_days": 30,
+    "order_id": "O053",
+    "net": 4054.5,
+    "tax": 767.12,
+    "gross": 4821.62,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P012",
+        "quantity": 5,
+        "unit_price": 5.4,
+        "net": 27.0
+      },
+      {
+        "position": 2,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 80.55,
+        "net": 4027.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-015",
+    "invoice_date": "2026-10-12",
+    "due_date": "2026-11-11",
+    "payment_terms_days": 30,
+    "order_id": "O053",
+    "net": 4054.5,
+    "tax": 767.12,
+    "gross": 4821.62,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P012",
+        "quantity": 5,
+        "unit_price": 5.4,
+        "tax_rate": 0.07,
+        "net": 27.0
+      },
+      {
+        "position": 2,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 80.55,
+        "tax_rate": 0.19,
+        "net": 4027.5
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

@@ -1,0 +1,85 @@
+{
+  "invoice_id": "INV-2026-007",
+  "template": "D",
+  "order_id": "O017",
+  "contract_id": "K011",
+  "fields": {
+    "customer_name": "Hande",
+    "customer_address": "Truppstr. 17/30, 24020 Geldern, DE",
+    "customer_vat_id": "DE395376724",
+    "invoice_number": "INV-2026-007",
+    "invoice_date": "2026-10-05",
+    "due_date": "2026-11-04",
+    "payment_terms_days": 30,
+    "order_id": "O017",
+    "net": 6354.0,
+    "tax": 1207.26,
+    "gross": 7561.26,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P015",
+        "quantity": 40,
+        "unit_price": 3.6,
+        "net": 144.0
+      },
+      {
+        "position": 2,
+        "product_id": "P022",
+        "quantity": 25,
+        "unit_price": 39.6,
+        "net": 990.0
+      },
+      {
+        "position": 3,
+        "product_id": "P007",
+        "quantity": 100,
+        "unit_price": 52.2,
+        "net": 5220.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Hande",
+    "customer_address": "Truppstr. 17/30, 24020 Geldern, DE",
+    "customer_vat_id": "DE395376724",
+    "invoice_number": "INV-2026-007",
+    "invoice_date": "2026-10-05",
+    "due_date": "2026-11-04",
+    "payment_terms_days": 30,
+    "order_id": "O017",
+    "net": 6354.0,
+    "tax": 1207.26,
+    "gross": 7561.26,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P015",
+        "quantity": 40,
+        "unit_price": 3.6,
+        "tax_rate": 0.19,
+        "net": 144.0
+      },
+      {
+        "position": 2,
+        "product_id": "P022",
+        "quantity": 25,
+        "unit_price": 39.6,
+        "tax_rate": 0.19,
+        "net": 990.0
+      },
+      {
+        "position": 3,
+        "product_id": "P007",
+        "quantity": 100,
+        "unit_price": 52.2,
+        "tax_rate": 0.19,
+        "net": 5220.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

@@ -1,0 +1,100 @@
+{
+  "invoice_id": "INV-2026-030",
+  "template": "C",
+  "order_id": "O042",
+  "contract_id": "K003",
+  "fields": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-030",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-12-08",
+    "payment_terms_days": 45,
+    "order_id": "O042",
+    "net": 4822.5,
+    "tax": 916.29,
+    "gross": 5738.79,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 5,
+        "unit_price": 69.5,
+        "net": 347.5
+      },
+      {
+        "position": 2,
+        "product_id": "P029",
+        "quantity": 5,
+        "unit_price": 72.5,
+        "net": 362.5
+      },
+      {
+        "position": 3,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 63.0,
+        "net": 3150.0
+      },
+      {
+        "position": 4,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 38.5,
+        "net": 962.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-030",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-12-08",
+    "payment_terms_days": 45,
+    "order_id": "O042",
+    "net": 4822.5,
+    "tax": 916.29,
+    "gross": 5738.79,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 5,
+        "unit_price": 69.5,
+        "tax_rate": 0.19,
+        "net": 347.5
+      },
+      {
+        "position": 2,
+        "product_id": "P029",
+        "quantity": 5,
+        "unit_price": 72.5,
+        "tax_rate": 0.19,
+        "net": 362.5
+      },
+      {
+        "position": 3,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 63.0,
+        "tax_rate": 0.19,
+        "net": 3150.0
+      },
+      {
+        "position": 4,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 38.5,
+        "tax_rate": 0.19,
+        "net": 962.5
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

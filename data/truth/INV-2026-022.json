@@ -1,0 +1,97 @@
+{
+  "invoice_id": "INV-2026-022",
+  "template": "C",
+  "order_id": "O058",
+  "contract_id": "K001",
+  "fields": {
+    "customer_name": "Hörle Stiftung & Co. KG",
+    "customer_address": "Koch IIweg 87, 86959 Leipziger Land, DE",
+    "customer_vat_id": "DE104332181",
+    "invoice_number": "INV-2026-022",
+    "invoice_date": "2026-10-17",
+    "due_date": "2026-10-31",
+    "payment_terms_days": 14,
+    "order_id": "O058",
+    "net": 6010.0,
+    "tax": 1141.9,
+    "gross": 7151.9,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P006",
+        "quantity": 40,
+        "unit_price": 101.5,
+        "net": 4060.0
+      },
+      {
+        "position": 2,
+        "product_id": "P015",
+        "quantity": 50,
+        "unit_price": 4.0,
+        "net": 200.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 20,
+        "unit_price": 87.5,
+        "net": 1750.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-022",
+    "invoice_date": "2026-10-17",
+    "due_date": "2026-11-16",
+    "payment_terms_days": 30,
+    "order_id": "O058",
+    "net": 5409.0,
+    "tax": 1027.71,
+    "gross": 6436.71,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P006",
+        "quantity": 40,
+        "unit_price": 91.35,
+        "tax_rate": 0.19,
+        "net": 3654.0
+      },
+      {
+        "position": 2,
+        "product_id": "P015",
+        "quantity": 50,
+        "unit_price": 3.6,
+        "tax_rate": 0.19,
+        "net": 180.0
+      },
+      {
+        "position": 3,
+        "product_id": "P027",
+        "quantity": 20,
+        "unit_price": 78.75,
+        "tax_rate": 0.19,
+        "net": 1575.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E8",
+      "order_id": "O058",
+      "expected_customer": "Hörle Stiftung & Co. KG",
+      "found_customer": "Paffrath KG",
+      "lookup_chain": [
+        "invoice order O058 -> order record",
+        "order customer C001",
+        "compare with invoiced customer"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_human_review"
+}

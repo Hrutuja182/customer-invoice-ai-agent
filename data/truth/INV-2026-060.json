@@ -1,0 +1,55 @@
+{
+  "invoice_id": "INV-2026-060",
+  "template": "A",
+  "order_id": "O035",
+  "contract_id": "K016",
+  "fields": {
+    "customer_name": "Leclerc Rousset et Fils",
+    "customer_address": "4, avenue Adrienne Hervé, 33560 Humbert-sur-Jacquet, FR",
+    "customer_vat_id": "FR627048281",
+    "invoice_number": "INV-2026-060",
+    "invoice_date": "2026-11-17",
+    "due_date": "2027-01-01",
+    "payment_terms_days": 45,
+    "order_id": "O035",
+    "net": 1690.0,
+    "tax": 0.0,
+    "gross": 1690.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P013",
+        "quantity": 20,
+        "unit_price": 84.5,
+        "net": 1690.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Leclerc Rousset et Fils",
+    "customer_address": "4, avenue Adrienne Hervé, 33560 Humbert-sur-Jacquet, FR",
+    "customer_vat_id": "FR627048281",
+    "invoice_number": "INV-2026-060",
+    "invoice_date": "2026-11-17",
+    "due_date": "2027-01-01",
+    "payment_terms_days": 45,
+    "order_id": "O035",
+    "net": 1690.0,
+    "tax": 0.0,
+    "gross": 1690.0,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P013",
+        "quantity": 20,
+        "unit_price": 84.5,
+        "tax_rate": 0.0,
+        "net": 1690.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

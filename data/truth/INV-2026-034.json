@@ -1,0 +1,85 @@
+{
+  "invoice_id": "INV-2026-034",
+  "template": "C",
+  "order_id": "O048",
+  "contract_id": "K015",
+  "fields": {
+    "customer_name": "Holmberg AB",
+    "customer_address": "Industrivägen 60, 78956 Alingsås, SE",
+    "customer_vat_id": "SE480184514",
+    "invoice_number": "INV-2026-034",
+    "invoice_date": "2026-10-27",
+    "due_date": "2026-12-26",
+    "payment_terms_days": 60,
+    "order_id": "O048",
+    "net": 917.5,
+    "tax": 0.0,
+    "gross": 917.5,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P011",
+        "quantity": 5,
+        "unit_price": 12.5,
+        "net": 62.5
+      },
+      {
+        "position": 2,
+        "product_id": "P029",
+        "quantity": 10,
+        "unit_price": 72.5,
+        "net": 725.0
+      },
+      {
+        "position": 3,
+        "product_id": "P018",
+        "quantity": 10,
+        "unit_price": 13.0,
+        "net": 130.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Holmberg AB",
+    "customer_address": "Industrivägen 60, 78956 Alingsås, SE",
+    "customer_vat_id": "SE480184514",
+    "invoice_number": "INV-2026-034",
+    "invoice_date": "2026-10-27",
+    "due_date": "2026-12-26",
+    "payment_terms_days": 60,
+    "order_id": "O048",
+    "net": 917.5,
+    "tax": 0.0,
+    "gross": 917.5,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P011",
+        "quantity": 5,
+        "unit_price": 12.5,
+        "tax_rate": 0.0,
+        "net": 62.5
+      },
+      {
+        "position": 2,
+        "product_id": "P029",
+        "quantity": 10,
+        "unit_price": 72.5,
+        "tax_rate": 0.0,
+        "net": 725.0
+      },
+      {
+        "position": 3,
+        "product_id": "P018",
+        "quantity": 10,
+        "unit_price": 13.0,
+        "tax_rate": 0.0,
+        "net": 130.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

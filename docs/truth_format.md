@@ -1,0 +1,20 @@
+{
+  "invoice_id": "INV-2026-017",
+  "template": "B",
+  "order_id": "O012",
+  "contract_id": "K007",
+  "fields":  { "customer_name": "...", "customer_address": "...", "customer_vat_id": "...",
+               "invoice_number": "...", "invoice_date": "2026-10-05", "due_date": "2026-11-04",
+               "payment_terms_days": 30, "order_id": "O012",
+               "net": 432.00, "tax": 0.00, "gross": 432.00,
+               "lines": [{"position": 1, "product_id": "P003", "quantity": 5, "unit_price": 21.60, "net": 108.00}] },
+  "printed": { "customer_name": "...", "customer_address": "...", "customer_vat_id": "...",
+               "invoice_number": "...", "invoice_date": "2026-10-05", "due_date": "2026-11-04",
+               "payment_terms_days": 30, "order_id": "O012",
+               "net": 432.00, "tax": 0.00, "gross": 432.00, "reverse_charge_note": true,
+               "lines": [{"position": 1, "product_id": "P003", "quantity": 5, "unit_price": 21.60,
+                          "tax_rate": 0.0, "net": 108.00}] },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

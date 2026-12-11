@@ -1,0 +1,98 @@
+{
+  "invoice_id": "INV-2026-053",
+  "template": "B",
+  "order_id": "O029",
+  "contract_id": "K010",
+  "fields": {
+    "customer_name": "Bloch van der Dussen GmbH & Co. OHG",
+    "customer_address": "Ladeckgasse 326, 70086 Angermünde, DE",
+    "customer_vat_id": "DE350305641",
+    "invoice_number": "INV-2026-053",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-12-11",
+    "payment_terms_days": 30,
+    "order_id": "O029",
+    "net": 6561.0,
+    "tax": 1246.59,
+    "gross": 7807.59,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 50,
+        "unit_price": 39.6,
+        "net": 1980.0
+      },
+      {
+        "position": 2,
+        "product_id": "P028",
+        "quantity": 20,
+        "unit_price": 34.65,
+        "net": 693.0
+      },
+      {
+        "position": 3,
+        "product_id": "P004",
+        "quantity": 40,
+        "unit_price": 97.2,
+        "net": 3888.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Bloch van der Dussen GmbH & Co. OHG",
+    "customer_address": "Ladeckgasse 326, 70086 Angermünde, DE",
+    "customer_vat_id": "DE350305641",
+    "invoice_number": "INV-2026-053",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-12-11",
+    "payment_terms_days": 30,
+    "order_id": "O029",
+    "net": 6993.0,
+    "tax": 1328.67,
+    "gross": 8321.67,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 50,
+        "unit_price": 39.6,
+        "tax_rate": 0.19,
+        "net": 1980.0
+      },
+      {
+        "position": 2,
+        "product_id": "P028",
+        "quantity": 20,
+        "unit_price": 34.65,
+        "tax_rate": 0.19,
+        "net": 693.0
+      },
+      {
+        "position": 3,
+        "product_id": "P004",
+        "quantity": 40,
+        "unit_price": 108.0,
+        "tax_rate": 0.19,
+        "net": 4320.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E9",
+      "line": 3,
+      "expected": 97.2,
+      "found": 108.0,
+      "lookup_chain": [
+        "customer C010 -> contract K010",
+        "discount percent or special price",
+        "product P004 list price 108.00",
+        "expected unit price 97.20"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_correction"
+}

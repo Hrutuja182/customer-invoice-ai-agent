@@ -1,0 +1,112 @@
+{
+  "invoice_id": "INV-2026-058",
+  "template": "C",
+  "order_id": "O012",
+  "contract_id": "K004",
+  "fields": {
+    "customer_name": "Kuhl AG",
+    "customer_address": "Corina-Renner-Gasse 1, 00284 Warendorf, DE",
+    "customer_vat_id": "DE026542351",
+    "invoice_number": "INV-2026-058",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-11-29",
+    "payment_terms_days": 14,
+    "order_id": "O012",
+    "net": 6307.5,
+    "tax": 1198.43,
+    "gross": 7505.93,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P018",
+        "quantity": 5,
+        "unit_price": 13.0,
+        "net": 65.0
+      },
+      {
+        "position": 2,
+        "product_id": "P023",
+        "quantity": 5,
+        "unit_price": 74.5,
+        "net": 372.5
+      },
+      {
+        "position": 3,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 89.5,
+        "net": 4475.0
+      },
+      {
+        "position": 4,
+        "product_id": "P001",
+        "quantity": 10,
+        "unit_price": 139.5,
+        "net": 1395.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Flink & van Laarhoven",
+    "customer_address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "customer_vat_id": "NL489325288",
+    "invoice_number": "INV-2026-058",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-12-15",
+    "payment_terms_days": 30,
+    "order_id": "O012",
+    "net": 5992.45,
+    "tax": 0.0,
+    "gross": 5992.45,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P018",
+        "quantity": 5,
+        "unit_price": 12.35,
+        "tax_rate": 0.0,
+        "net": 61.75
+      },
+      {
+        "position": 2,
+        "product_id": "P023",
+        "quantity": 5,
+        "unit_price": 70.78,
+        "tax_rate": 0.0,
+        "net": 353.9
+      },
+      {
+        "position": 3,
+        "product_id": "P014",
+        "quantity": 50,
+        "unit_price": 85.03,
+        "tax_rate": 0.0,
+        "net": 4251.5
+      },
+      {
+        "position": 4,
+        "product_id": "P001",
+        "quantity": 10,
+        "unit_price": 132.53,
+        "tax_rate": 0.0,
+        "net": 1325.3
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E8",
+      "order_id": "O012",
+      "expected_customer": "Kuhl AG",
+      "found_customer": "Flink & van Laarhoven",
+      "lookup_chain": [
+        "invoice order O012 -> order record",
+        "order customer C004",
+        "compare with invoiced customer"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_human_review"
+}

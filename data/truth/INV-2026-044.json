@@ -1,0 +1,70 @@
+{
+  "invoice_id": "INV-2026-044",
+  "template": "A",
+  "order_id": "O019",
+  "contract_id": "K006",
+  "fields": {
+    "customer_name": "Jopich",
+    "customer_address": "Pärtzeltplatz 3-3, 73388 Nabburg, DE",
+    "customer_vat_id": "DE816184959",
+    "invoice_number": "INV-2026-044",
+    "invoice_date": "2026-11-04",
+    "due_date": "2026-12-04",
+    "payment_terms_days": 30,
+    "order_id": "O019",
+    "net": 12025.0,
+    "tax": 2284.75,
+    "gross": 14309.75,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 100,
+        "unit_price": 69.5,
+        "net": 6950.0
+      },
+      {
+        "position": 2,
+        "product_id": "P006",
+        "quantity": 50,
+        "unit_price": 101.5,
+        "net": 5075.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Jopich",
+    "customer_address": "Pärtzeltplatz 3-3, 73388 Nabburg, DE",
+    "customer_vat_id": "DE816184959",
+    "invoice_number": "INV-2026-044",
+    "invoice_date": "2026-11-04",
+    "due_date": "2026-12-04",
+    "payment_terms_days": 30,
+    "order_id": "O019",
+    "net": 12025.0,
+    "tax": 2284.75,
+    "gross": 14309.75,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 100,
+        "unit_price": 69.5,
+        "tax_rate": 0.19,
+        "net": 6950.0
+      },
+      {
+        "position": 2,
+        "product_id": "P006",
+        "quantity": 50,
+        "unit_price": 101.5,
+        "tax_rate": 0.19,
+        "net": 5075.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

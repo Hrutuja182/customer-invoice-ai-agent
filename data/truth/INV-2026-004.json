@@ -1,0 +1,109 @@
+{
+  "invoice_id": "INV-2026-004",
+  "template": "A",
+  "order_id": "O023",
+  "contract_id": "K005",
+  "fields": {
+    "customer_name": "Bolnbach Losekann KG",
+    "customer_address": "Hertrampfstr. 7-1, 01047 Herford, DE",
+    "customer_vat_id": "DE161559407",
+    "invoice_number": "INV-2026-004",
+    "invoice_date": "2026-10-03",
+    "due_date": "2026-10-17",
+    "payment_terms_days": 14,
+    "order_id": "O023",
+    "net": 15680.0,
+    "tax": 2979.2,
+    "gross": 18659.2,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P020",
+        "quantity": 10,
+        "unit_price": 51.5,
+        "net": 515.0
+      },
+      {
+        "position": 2,
+        "product_id": "P024",
+        "quantity": 100,
+        "unit_price": 82.5,
+        "net": 8250.0
+      },
+      {
+        "position": 3,
+        "product_id": "P005",
+        "quantity": 10,
+        "unit_price": 61.5,
+        "net": 615.0
+      },
+      {
+        "position": 4,
+        "product_id": "P030",
+        "quantity": 100,
+        "unit_price": 63.0,
+        "net": 6300.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Bolnbach Losekann KG",
+    "customer_address": "Hertrampfstr. 7-1, 01047 Herford, DE",
+    "customer_vat_id": "DE161559407",
+    "invoice_number": "INV-2026-004",
+    "invoice_date": "2026-10-03",
+    "due_date": "2026-11-17",
+    "payment_terms_days": 45,
+    "order_id": "O023",
+    "net": 15680.0,
+    "tax": 2979.2,
+    "gross": 18659.2,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P020",
+        "quantity": 10,
+        "unit_price": 51.5,
+        "tax_rate": 0.19,
+        "net": 515.0
+      },
+      {
+        "position": 2,
+        "product_id": "P024",
+        "quantity": 100,
+        "unit_price": 82.5,
+        "tax_rate": 0.19,
+        "net": 8250.0
+      },
+      {
+        "position": 3,
+        "product_id": "P005",
+        "quantity": 10,
+        "unit_price": 61.5,
+        "tax_rate": 0.19,
+        "net": 615.0
+      },
+      {
+        "position": 4,
+        "product_id": "P030",
+        "quantity": 100,
+        "unit_price": 63.0,
+        "tax_rate": 0.19,
+        "net": 6300.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E6",
+      "expected_days": 14,
+      "found_days": 45,
+      "lookup_chain": [
+        "customer C005 -> contract K005 -> payment_terms_days 14"
+      ]
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

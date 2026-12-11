@@ -1,0 +1,114 @@
+{
+  "invoice_id": "INV-2026-025",
+  "template": "B",
+  "order_id": "O036",
+  "contract_id": "K009",
+  "fields": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-025",
+    "invoice_date": "2026-10-20",
+    "due_date": "2026-11-19",
+    "payment_terms_days": 30,
+    "order_id": "O036",
+    "net": 4281.75,
+    "tax": 767.91,
+    "gross": 5049.66,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P020",
+        "quantity": 40,
+        "unit_price": 46.35,
+        "net": 1854.0
+      },
+      {
+        "position": 2,
+        "product_id": "P017",
+        "quantity": 10,
+        "unit_price": 10.35,
+        "net": 103.5
+      },
+      {
+        "position": 3,
+        "product_id": "P004",
+        "quantity": 20,
+        "unit_price": 97.2,
+        "net": 1944.0
+      },
+      {
+        "position": 4,
+        "product_id": "P013",
+        "quantity": 5,
+        "unit_price": 76.05,
+        "net": 380.25
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-025",
+    "invoice_date": "2026-10-20",
+    "due_date": "2026-11-19",
+    "payment_terms_days": 30,
+    "order_id": "O036",
+    "net": 4333.5,
+    "tax": 777.74,
+    "gross": 5111.24,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P020",
+        "quantity": 40,
+        "unit_price": 46.35,
+        "tax_rate": 0.19,
+        "net": 1854.0
+      },
+      {
+        "position": 2,
+        "product_id": "P017",
+        "quantity": 15,
+        "unit_price": 10.35,
+        "tax_rate": 0.19,
+        "net": 155.25
+      },
+      {
+        "position": 3,
+        "product_id": "P004",
+        "quantity": 20,
+        "unit_price": 97.2,
+        "tax_rate": 0.19,
+        "net": 1944.0
+      },
+      {
+        "position": 4,
+        "product_id": "P013",
+        "quantity": 5,
+        "unit_price": 76.05,
+        "tax_rate": 0.07,
+        "net": 380.25
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 5049.66,
+      "found_gross": 5111.24,
+      "difference": 61.58,
+      "lookup_chain": [
+        "order O036 -> order lines",
+        "customer C009 -> contract K009 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

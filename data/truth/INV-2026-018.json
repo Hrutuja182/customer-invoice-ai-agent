@@ -1,0 +1,113 @@
+{
+  "invoice_id": "INV-2026-018",
+  "template": "C",
+  "order_id": "O054",
+  "contract_id": "K009",
+  "fields": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-018",
+    "invoice_date": "2026-10-14",
+    "due_date": "2026-11-13",
+    "payment_terms_days": 30,
+    "order_id": "O054",
+    "net": 14337.0,
+    "tax": 2724.04,
+    "gross": 17061.04,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P001",
+        "quantity": 40,
+        "unit_price": 125.55,
+        "net": 5022.0
+      },
+      {
+        "position": 2,
+        "product_id": "P017",
+        "quantity": 50,
+        "unit_price": 10.35,
+        "net": 517.5
+      },
+      {
+        "position": 3,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 56.7,
+        "net": 2835.0
+      },
+      {
+        "position": 4,
+        "product_id": "P026",
+        "quantity": 50,
+        "unit_price": 119.25,
+        "net": 5962.5
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Paffrath KG",
+    "customer_address": "Marianne-Heinrich-Weg 7/9, 88595 Görlitz, DE",
+    "customer_vat_id": "DE928327648",
+    "invoice_number": "INV-2026-018",
+    "invoice_date": "2026-10-14",
+    "due_date": "2026-11-13",
+    "payment_terms_days": 30,
+    "order_id": "O054",
+    "net": 14999.5,
+    "tax": 2849.91,
+    "gross": 17849.41,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P001",
+        "quantity": 40,
+        "unit_price": 125.55,
+        "tax_rate": 0.19,
+        "net": 5022.0
+      },
+      {
+        "position": 2,
+        "product_id": "P017",
+        "quantity": 50,
+        "unit_price": 10.35,
+        "tax_rate": 0.19,
+        "net": 517.5
+      },
+      {
+        "position": 3,
+        "product_id": "P030",
+        "quantity": 50,
+        "unit_price": 56.7,
+        "tax_rate": 0.19,
+        "net": 2835.0
+      },
+      {
+        "position": 4,
+        "product_id": "P026",
+        "quantity": 50,
+        "unit_price": 132.5,
+        "tax_rate": 0.19,
+        "net": 6625.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E9",
+      "line": 4,
+      "expected": 119.25,
+      "found": 132.5,
+      "lookup_chain": [
+        "customer C009 -> contract K009",
+        "discount percent or special price",
+        "product P026 list price 132.50",
+        "expected unit price 119.25"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_correction"
+}

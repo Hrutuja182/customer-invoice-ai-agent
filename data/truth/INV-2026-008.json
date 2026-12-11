@@ -1,0 +1,55 @@
+{
+  "invoice_id": "INV-2026-008",
+  "template": "A",
+  "order_id": "O057",
+  "contract_id": "K020",
+  "fields": {
+    "customer_name": "Comercializadora Gárate S.L.N.E",
+    "customer_address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "customer_vat_id": "ES278248963",
+    "invoice_number": "INV-2026-008",
+    "invoice_date": "2026-10-06",
+    "due_date": "2026-11-05",
+    "payment_terms_days": 30,
+    "order_id": "O057",
+    "net": 10403.0,
+    "tax": 0.0,
+    "gross": 10403.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 100,
+        "unit_price": 104.03,
+        "net": 10403.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Comercializadora Gárate S.L.N.E",
+    "customer_address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "customer_vat_id": "ES278248963",
+    "invoice_number": "INV-2026-008",
+    "invoice_date": "2026-10-06",
+    "due_date": "2026-11-05",
+    "payment_terms_days": 30,
+    "order_id": "O057",
+    "net": 10403.0,
+    "tax": 0.0,
+    "gross": 10403.0,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P025",
+        "quantity": 100,
+        "unit_price": 104.03,
+        "tax_rate": 0.0,
+        "net": 10403.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 3,
+  "expected_recommendation": "ready_to_send"
+}

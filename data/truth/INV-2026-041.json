@@ -1,0 +1,67 @@
+{
+  "invoice_id": "INV-2026-041",
+  "template": "B",
+  "order_id": "O032",
+  "contract_id": "K001",
+  "fields": {
+    "customer_name": "Hörle Stiftung & Co. KG",
+    "customer_address": "Koch IIweg 87, 86959 Leipziger Land, DE",
+    "customer_vat_id": "DE104332181",
+    "invoice_number": "INV-2026-041",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-11-16",
+    "payment_terms_days": 14,
+    "order_id": "O032",
+    "net": 725.0,
+    "tax": 137.75,
+    "gross": 862.75,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P029",
+        "quantity": 10,
+        "unit_price": 72.5,
+        "net": 725.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Comercializadora Gárate S.L.N.E",
+    "customer_address": "Rambla de Apolonia Exposito 50 Puerta 2 , 09045 Lugo, ES",
+    "customer_vat_id": "ES278248963",
+    "invoice_number": "INV-2026-041",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-12-02",
+    "payment_terms_days": 30,
+    "order_id": "O032",
+    "net": 688.8,
+    "tax": 0.0,
+    "gross": 688.8,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P029",
+        "quantity": 10,
+        "unit_price": 68.88,
+        "tax_rate": 0.0,
+        "net": 688.8
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E8",
+      "order_id": "O032",
+      "expected_customer": "Hörle Stiftung & Co. KG",
+      "found_customer": "Comercializadora Gárate S.L.N.E",
+      "lookup_chain": [
+        "invoice order O032 -> order record",
+        "order customer C001",
+        "compare with invoiced customer"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_human_review"
+}

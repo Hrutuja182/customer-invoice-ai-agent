@@ -1,0 +1,55 @@
+{
+  "invoice_id": "INV-2026-057",
+  "template": "B",
+  "order_id": "O006",
+  "contract_id": "K007",
+  "fields": {
+    "customer_name": "Kaul GmbH & Co. KG",
+    "customer_address": "Wellerstr. 0, 27088 Scheinfeld, DE",
+    "customer_vat_id": "DE310341316",
+    "invoice_number": "INV-2026-057",
+    "invoice_date": "2026-11-14",
+    "due_date": "2026-12-14",
+    "payment_terms_days": 30,
+    "order_id": "O006",
+    "net": 866.25,
+    "tax": 164.59,
+    "gross": 1030.84,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 34.65,
+        "net": 866.25
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Kaul GmbH & Co. KG",
+    "customer_address": "Wellerstr. 0, 27088 Scheinfeld, DE",
+    "customer_vat_id": "DE310341316",
+    "invoice_number": "INV-2026-057",
+    "invoice_date": "2026-11-14",
+    "due_date": "2026-12-14",
+    "payment_terms_days": 30,
+    "order_id": "O006",
+    "net": 866.25,
+    "tax": 164.59,
+    "gross": 1030.84,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 25,
+        "unit_price": 34.65,
+        "tax_rate": 0.19,
+        "net": 866.25
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 2,
+  "expected_recommendation": "ready_to_send"
+}

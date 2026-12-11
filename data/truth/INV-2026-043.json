@@ -1,0 +1,82 @@
+{
+  "invoice_id": "INV-2026-043",
+  "template": "D",
+  "order_id": "O020",
+  "contract_id": "K002",
+  "fields": {
+    "customer_name": "Pölitz Riehl Stiftung & Co. KG",
+    "customer_address": "Raik-Hecker-Ring 3, 90128 Uelzen, DE",
+    "customer_vat_id": "DE960013389",
+    "invoice_number": "INV-2026-043",
+    "invoice_date": "2026-11-03",
+    "due_date": "2026-12-03",
+    "payment_terms_days": 30,
+    "order_id": "O020",
+    "net": 3175.0,
+    "tax": 603.25,
+    "gross": 3778.25,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 40,
+        "unit_price": 69.5,
+        "net": 2780.0
+      },
+      {
+        "position": 2,
+        "product_id": "P010",
+        "quantity": 10,
+        "unit_price": 39.5,
+        "net": 395.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Mangold KG",
+    "customer_address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "customer_vat_id": "DE238849696",
+    "invoice_number": "INV-2026-043",
+    "invoice_date": "2026-11-03",
+    "due_date": "2026-12-03",
+    "payment_terms_days": 30,
+    "order_id": "O020",
+    "net": 3175.0,
+    "tax": 603.25,
+    "gross": 3778.25,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P009",
+        "quantity": 40,
+        "unit_price": 69.5,
+        "tax_rate": 0.19,
+        "net": 2780.0
+      },
+      {
+        "position": 2,
+        "product_id": "P010",
+        "quantity": 10,
+        "unit_price": 39.5,
+        "tax_rate": 0.19,
+        "net": 395.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E8",
+      "order_id": "O020",
+      "expected_customer": "Pölitz Riehl Stiftung & Co. KG",
+      "found_customer": "Mangold KG",
+      "lookup_chain": [
+        "invoice order O020 -> order record",
+        "order customer C002",
+        "compare with invoiced customer"
+      ]
+    }
+  ],
+  "reasoning_level": 2,
+  "expected_recommendation": "needs_human_review"
+}

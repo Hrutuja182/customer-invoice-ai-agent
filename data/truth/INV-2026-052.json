@@ -1,0 +1,84 @@
+{
+  "invoice_id": "INV-2026-052",
+  "template": "A",
+  "order_id": "O001",
+  "contract_id": "K012",
+  "fields": {
+    "customer_name": "Mangold KG",
+    "customer_address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "customer_vat_id": "DE238849696",
+    "invoice_number": "INV-2026-052",
+    "invoice_date": "2026-11-10",
+    "due_date": "2026-12-10",
+    "payment_terms_days": 30,
+    "order_id": "O001",
+    "net": 5060.0,
+    "tax": 961.4,
+    "gross": 6021.4,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 20,
+        "unit_price": 44.0,
+        "net": 880.0
+      },
+      {
+        "position": 2,
+        "product_id": "P003",
+        "quantity": 40,
+        "unit_price": 104.5,
+        "net": 4180.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Mangold KG",
+    "customer_address": "Neuschäferstraße 7759, 30787 Potsdam, DE",
+    "customer_vat_id": "DE238849696",
+    "invoice_number": "INV-2026-052",
+    "invoice_date": "2026-11-10",
+    "due_date": "2026-12-10",
+    "payment_terms_days": 30,
+    "order_id": "O001",
+    "net": 7150.0,
+    "tax": 1358.5,
+    "gross": 8508.5,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 20,
+        "unit_price": 44.0,
+        "tax_rate": 0.19,
+        "net": 880.0
+      },
+      {
+        "position": 2,
+        "product_id": "P003",
+        "quantity": 60,
+        "unit_price": 104.5,
+        "tax_rate": 0.19,
+        "net": 6270.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 6021.4,
+      "found_gross": 8508.5,
+      "difference": 2487.1,
+      "lookup_chain": [
+        "order O001 -> order lines",
+        "customer C012 -> contract K012 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

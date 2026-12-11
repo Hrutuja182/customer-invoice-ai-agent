@@ -1,0 +1,85 @@
+{
+  "invoice_id": "INV-2026-048",
+  "template": "A",
+  "order_id": "O018",
+  "contract_id": "K003",
+  "fields": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-048",
+    "invoice_date": "2026-11-07",
+    "due_date": "2026-12-22",
+    "payment_terms_days": 45,
+    "order_id": "O018",
+    "net": 13420.0,
+    "tax": 2474.8,
+    "gross": 15894.8,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P002",
+        "quantity": 100,
+        "unit_price": 114.0,
+        "net": 11400.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 10,
+        "unit_price": 139.5,
+        "net": 1395.0
+      },
+      {
+        "position": 3,
+        "product_id": "P011",
+        "quantity": 50,
+        "unit_price": 12.5,
+        "net": 625.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Lindau Neuschäfer GbR",
+    "customer_address": "Kambsgasse 17, 41409 Demmin, DE",
+    "customer_vat_id": "DE083863794",
+    "invoice_number": "INV-2026-048",
+    "invoice_date": "2026-11-07",
+    "due_date": "2026-12-22",
+    "payment_terms_days": 45,
+    "order_id": "O018",
+    "net": 13420.0,
+    "tax": 2474.8,
+    "gross": 15894.8,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P002",
+        "quantity": 100,
+        "unit_price": 114.0,
+        "tax_rate": 0.19,
+        "net": 11400.0
+      },
+      {
+        "position": 2,
+        "product_id": "P001",
+        "quantity": 10,
+        "unit_price": 139.5,
+        "tax_rate": 0.19,
+        "net": 1395.0
+      },
+      {
+        "position": 3,
+        "product_id": "P011",
+        "quantity": 50,
+        "unit_price": 12.5,
+        "tax_rate": 0.07,
+        "net": 625.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

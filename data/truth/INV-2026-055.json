@@ -1,0 +1,62 @@
+{
+  "invoice_id": "INV-2026-055",
+  "template": "D",
+  "order_id": "O040",
+  "contract_id": "K001",
+  "fields": {
+    "customer_name": "Hörle Stiftung & Co. KG",
+    "customer_address": "Koch IIweg 87, 86959 Leipziger Land, DE",
+    "customer_vat_id": "DE104332181",
+    "invoice_number": "INV-2026-055",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "payment_terms_days": 14,
+    "order_id": "O040",
+    "net": 4400.0,
+    "tax": 836.0,
+    "gross": 5236.0,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 100,
+        "unit_price": 44.0,
+        "net": 4400.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Hörle Stiftung & Co. KG",
+    "customer_address": "Koch IIweg 87, 86959 Leipziger Land, DE",
+    "customer_vat_id": "DE104332661",
+    "invoice_number": "INV-2026-055",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "payment_terms_days": 14,
+    "order_id": "O040",
+    "net": 4400.0,
+    "tax": 836.0,
+    "gross": 5236.0,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P022",
+        "quantity": 100,
+        "unit_price": 44.0,
+        "tax_rate": 0.19,
+        "net": 4400.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E5",
+      "field": "vat_id",
+      "expected": "DE104332181",
+      "found": "DE104332661"
+    }
+  ],
+  "reasoning_level": 1,
+  "expected_recommendation": "needs_correction"
+}

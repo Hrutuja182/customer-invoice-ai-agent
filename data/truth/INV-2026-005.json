@@ -1,0 +1,70 @@
+{
+  "invoice_id": "INV-2026-005",
+  "template": "B",
+  "order_id": "O025",
+  "contract_id": "K005",
+  "fields": {
+    "customer_name": "Bolnbach Losekann KG",
+    "customer_address": "Hertrampfstr. 7-1, 01047 Herford, DE",
+    "customer_vat_id": "DE161559407",
+    "invoice_number": "INV-2026-005",
+    "invoice_date": "2026-10-04",
+    "due_date": "2026-10-18",
+    "payment_terms_days": 14,
+    "order_id": "O025",
+    "net": 1677.5,
+    "tax": 318.73,
+    "gross": 1996.23,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P014",
+        "quantity": 5,
+        "unit_price": 89.5,
+        "net": 447.5
+      },
+      {
+        "position": 2,
+        "product_id": "P005",
+        "quantity": 20,
+        "unit_price": 61.5,
+        "net": 1230.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Bolnbach Losekann KG",
+    "customer_address": "Hertrampfstr. 7-1, 01047 Herford, DE",
+    "customer_vat_id": "DE161559407",
+    "invoice_number": "INV-2026-005",
+    "invoice_date": "2026-10-04",
+    "due_date": "2026-10-18",
+    "payment_terms_days": 14,
+    "order_id": "O025",
+    "net": 1677.5,
+    "tax": 318.73,
+    "gross": 1996.23,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P014",
+        "quantity": 5,
+        "unit_price": 89.5,
+        "tax_rate": 0.19,
+        "net": 447.5
+      },
+      {
+        "position": 2,
+        "product_id": "P005",
+        "quantity": 20,
+        "unit_price": 61.5,
+        "tax_rate": 0.19,
+        "net": 1230.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 1,
+  "expected_recommendation": "ready_to_send"
+}

@@ -1,0 +1,84 @@
+{
+  "invoice_id": "INV-2026-006",
+  "template": "C",
+  "order_id": "O056",
+  "contract_id": "K013",
+  "fields": {
+    "customer_name": "Gunpf AG & Co. KG",
+    "customer_address": "Jutta-Gorlitz-Ring 85, 68656 Senftenberg, DE",
+    "customer_vat_id": "DE532871012",
+    "invoice_number": "INV-2026-006",
+    "invoice_date": "2026-10-05",
+    "due_date": "2026-12-04",
+    "payment_terms_days": 60,
+    "order_id": "O056",
+    "net": 7842.5,
+    "tax": 1490.08,
+    "gross": 9332.58,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P021",
+        "quantity": 5,
+        "unit_price": 78.5,
+        "net": 392.5
+      },
+      {
+        "position": 2,
+        "product_id": "P023",
+        "quantity": 100,
+        "unit_price": 74.5,
+        "net": 7450.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Gunpf AG & Co. KG",
+    "customer_address": "Jutta-Gorlitz-Ring 85, 68656 Senftenberg, DE",
+    "customer_vat_id": "DE532871012",
+    "invoice_number": "INV-2026-006",
+    "invoice_date": "2026-10-05",
+    "due_date": "2026-12-04",
+    "payment_terms_days": 60,
+    "order_id": "O056",
+    "net": 8587.5,
+    "tax": 1631.63,
+    "gross": 10219.13,
+    "reverse_charge_note": false,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P021",
+        "quantity": 5,
+        "unit_price": 78.5,
+        "tax_rate": 0.19,
+        "net": 392.5
+      },
+      {
+        "position": 2,
+        "product_id": "P023",
+        "quantity": 110,
+        "unit_price": 74.5,
+        "tax_rate": 0.19,
+        "net": 8195.0
+      }
+    ]
+  },
+  "errors": [
+    {
+      "type": "E11",
+      "line": 2,
+      "expected_gross": 9332.58,
+      "found_gross": 10219.13,
+      "difference": 886.55,
+      "lookup_chain": [
+        "order O056 -> order lines",
+        "customer C013 -> contract K013 and tax_status",
+        "product list prices and tax rates",
+        "expected net, tax and gross"
+      ]
+    }
+  ],
+  "reasoning_level": 3,
+  "expected_recommendation": "needs_human_review"
+}

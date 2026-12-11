@@ -1,0 +1,70 @@
+{
+  "invoice_id": "INV-2026-042",
+  "template": "C",
+  "order_id": "O021",
+  "contract_id": "K017",
+  "fields": {
+    "customer_name": "Flink & van Laarhoven",
+    "customer_address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "customer_vat_id": "NL489325288",
+    "invoice_number": "INV-2026-042",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-12-02",
+    "payment_terms_days": 30,
+    "order_id": "O021",
+    "net": 384.8,
+    "tax": 0.0,
+    "gross": 384.8,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 10,
+        "unit_price": 36.58,
+        "net": 365.8
+      },
+      {
+        "position": 2,
+        "product_id": "P015",
+        "quantity": 5,
+        "unit_price": 3.8,
+        "net": 19.0
+      }
+    ]
+  },
+  "printed": {
+    "customer_name": "Flink & van Laarhoven",
+    "customer_address": "Mirthelaan 090, 5678 WK Zuidhorn, NL",
+    "customer_vat_id": "NL489325288",
+    "invoice_number": "INV-2026-042",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-12-02",
+    "payment_terms_days": 30,
+    "order_id": "O021",
+    "net": 384.8,
+    "tax": 0.0,
+    "gross": 384.8,
+    "reverse_charge_note": true,
+    "lines": [
+      {
+        "position": 1,
+        "product_id": "P028",
+        "quantity": 10,
+        "unit_price": 36.58,
+        "tax_rate": 0.0,
+        "net": 365.8
+      },
+      {
+        "position": 2,
+        "product_id": "P015",
+        "quantity": 5,
+        "unit_price": 3.8,
+        "tax_rate": 0.0,
+        "net": 19.0
+      }
+    ]
+  },
+  "errors": [],
+  "reasoning_level": 3,
+  "expected_recommendation": "ready_to_send"
+}

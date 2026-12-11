@@ -1,0 +1,182 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Hex bolt M8 (100 pcs)",
+    "unit_price": 139.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P002",
+    "name": "Hex bolt M10 (100 pcs)",
+    "unit_price": 114.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P003",
+    "name": "Steel washer M8 (100 pcs)",
+    "unit_price": 104.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P004",
+    "name": "Steel washer M10 (100 pcs)",
+    "unit_price": 108.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P005",
+    "name": "Lock nut M8 (100 pcs)",
+    "unit_price": 61.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P006",
+    "name": "Cable ties (500 pcs)",
+    "unit_price": 101.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P007",
+    "name": "Safety gloves (pair)",
+    "unit_price": 58.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P008",
+    "name": "Safety goggles",
+    "unit_price": 135.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P009",
+    "name": "Ear protection",
+    "unit_price": 69.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P010",
+    "name": "Hard hat",
+    "unit_price": 39.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P011",
+    "name": "Technical manual",
+    "unit_price": 12.5,
+    "tax_rate": 0.07
+  },
+  {
+    "product_id": "P012",
+    "name": "Maintenance handbook",
+    "unit_price": 6.0,
+    "tax_rate": 0.07
+  },
+  {
+    "product_id": "P013",
+    "name": "Safety guide",
+    "unit_price": 84.5,
+    "tax_rate": 0.07
+  },
+  {
+    "product_id": "P014",
+    "name": "Hydraulic hose 2 m",
+    "unit_price": 89.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P015",
+    "name": "Hydraulic fitting",
+    "unit_price": 4.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P016",
+    "name": "Bearing 6204",
+    "unit_price": 107.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P017",
+    "name": "Bearing 6205",
+    "unit_price": 11.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P018",
+    "name": "Drive belt B50",
+    "unit_price": 13.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P019",
+    "name": "Lubricant 1 l",
+    "unit_price": 7.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P020",
+    "name": "Lubricant 5 l",
+    "unit_price": 51.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P021",
+    "name": "Cutting disc 125 mm",
+    "unit_price": 78.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P022",
+    "name": "Drill bit set",
+    "unit_price": 44.0,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P023",
+    "name": "Welding wire 1 kg",
+    "unit_price": 74.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P024",
+    "name": "Sealant cartridge",
+    "unit_price": 82.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P025",
+    "name": "Pipe clamp 32 mm",
+    "unit_price": 109.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P026",
+    "name": "Pipe clamp 50 mm",
+    "unit_price": 132.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P027",
+    "name": "Pressure gauge",
+    "unit_price": 87.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P028",
+    "name": "Valve DN15",
+    "unit_price": 38.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P029",
+    "name": "Valve DN25",
+    "unit_price": 72.5,
+    "tax_rate": 0.19
+  },
+  {
+    "product_id": "P030",
+    "name": "Spare parts kit",
+    "unit_price": 63.0,
+    "tax_rate": 0.19
+  }
+]
